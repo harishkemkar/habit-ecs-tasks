@@ -8,6 +8,7 @@ resource "aws_ecs_task_definition" "habit_api" {
   memory = 512
 
   execution_role_arn = var.ecs_execution_role_arn
+  task_role_arn      = var.ecs_task_role_arn
 
   container_definitions = jsonencode([
     {
